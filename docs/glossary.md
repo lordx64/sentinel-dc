@@ -1,0 +1,23 @@
+# Glossary
+
+- **DeviceCheck** — Apple framework (`DeviceCheck.framework`) that lets an app request a per-device, per-app token from Apple. The server validates the token with Apple.
+- **DCDevice** — Objective-C class in DeviceCheck; `currentDevice.generateTokenWithCompletionHandler:` returns the token.
+- **Sentinel-DC** — Name used in this report for Codex's DeviceCheck attestation + integrity-state system.
+- **`devicecheck-attestation`** — Logger/module name in the Electron main bundle.
+- **`attestation/generate`** — Internal app-server RPC handled by the desktop app.
+- **CBOR** — Concise Binary Object Representation; the envelope is a CBOR map prefixed `v1.` and base64url-encoded.
+- **`_devicecheck`** — Cookie set by `/backend-api/devicecheck`.
+- **`x-sentinel-dc`** — Header carrying `{"token":"…"}` on selected requests.
+- **`OAI-Package-Name`** — Header carrying the bundle ID alongside `x-sentinel-dc`.
+- **`X-OAI-IS`** — Request header carrying the integrity-state token.
+- **`X-OAI-IS-Update`** — Response header carrying the next integrity-state token.
+- **`ois1.*`** — Integrity-state token format.
+- **`X-OpenAI-Attach-*`** — Internal renderer→main control headers that request attachment of auth, desktop surface, DeviceCheck token, or integrity state.
+- **`x-oai-attestation`** — Header the CLI attaches to Responses API calls.
+- **`/backend-api/vs`** — Literal URL in the CLI binary for the attestation exchange; observed 404 on test account/build.
+- **`__Secure-oai-is`** — Webview cookie mirroring the integrity state.
+- **`electron-integrity-state-envelope`** — Electron global-state key for the integrity token.
+- **Sentry DSN** — Public client identifier for Sentry error ingestion.
+- **Statsig SDK key** — Public client key (`client-…`) for Statsig feature flags.
+- **OTLP** — OpenTelemetry Protocol; metrics endpoint `https://ab.chatgpt.com/otlp/v1/metrics`.
+- **CES** — OpenAI's telemetry intake proxy (`chat.openai.com/ces/v1/telemetry/intake`).

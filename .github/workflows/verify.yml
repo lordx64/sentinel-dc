@@ -1,0 +1,27 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Shell syntax
+        run: bash -n scripts/verify.sh scripts/probe.sh
+      - name: Hash file format
+        run: |
+          grep -vE '^\s*(#|$)' evidence/hashes.txt | while read -r hash path; do
+            echo "$hash" | grep -qE '^([0-9a-f]{40}|[0-9a-f]{64})$' || { echo "bad hash: $hash"; exit 1; }
+            test -n "$path" || { echo "missing path"; exit 1; }
+          done
+          echo "hash file OK"
+      - name: Required files
+        run: |
+          for f in README.md LICENSE docs/technical-analysis.md docs/privacy-impact.md \
+                   evidence/hashes.txt scripts/verify.sh scripts/probe.sh; do
+            test -f "$f" || { echo "missing $f"; exit 1; }
+          done
+          echo "files OK"

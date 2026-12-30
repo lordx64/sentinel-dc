@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Sentinel-DC: reverse engineering and privacy analysis of OpenAI Codex desktop device attestation"
+message: "If you use this analysis, cite it as below."
+type: report
+authors:
+  - name: "lordx64"
+date-released: "2026-12-30"
+url: "https://github.com/lordx64/sentinel-dc"
+abstract: >-
+  Reverse engineering of the OpenAI Codex desktop app's DeviceCheck attestation,
+  integrity-state, and telemetry components (app 26.928.20755, build 12246).
+keywords:
+  - Codex
+  - OpenAI
+  - DeviceCheck
+  - telemetry
+  - privacy
+  - reverse engineering
+  - macOS
