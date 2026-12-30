@@ -1,0 +1,24 @@
+# SHA-256 hashes — ChatGPT.app (Codex Desktop) 26.928.20755 build 12246
+# Paths relative to /Applications/ChatGPT.app/Contents/
+2301fba40bd8fa237ccdb1369363e1deefaf27953da2d767d428225d5e9eedee  Resources/app.asar
+be8b763bd00fc286e32fa7b6ffe43cc13414bcfdb68285c5b35dd35d2a869bab  Resources/native/devicecheck.node
+fd00d53b87361e4b7a800546a0cb3c5c78a173c71c69e16e34868b580f56256e  Resources/native/remote-control-device-key.node
+40d587578894159d617cca2af15db8e3d39c6ed8b6267a8a294da65a178a0f30  Resources/native/sky.node
+ccd1b9441d35ce30102059c78514a125d676e6765ea1d001033e8cbe88718314  Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+cc02fea0bc65e50e0f8ed1eac3412521dd6d9be5d2d2e5e64b3200366758336e  Resources/codex-cli/bin/codex-code-mode-host
+b1bc3d06c5a6109a3d2f8358a5877ecf2a89f49f258cf16d6151fbe47a7e7265  Info.plist
+
+# Extracted from app.asar (paths relative to archive root)
+7d8510d010b05546aa5a62a47009295d7781356a35973de9ec58e7bcdbe5d062  package.json
+a4f5c2a3370c1b50f1a1c371fe2ebe6d196152e6c245be0dcdf04b02e7cac172  .vite/build/main-DPn4U9E8.js
+d152df26e2ec31fb745335b9684c577d1c592a65611fb45c2be4a37682284944  .vite/build/bootstrap-ClH9X4Aa.js
+99d12495c2a50e2a55b888ff0a5785563480614b345455ef56e1b100b5df7490  .vite/build/worker.js
+4ff55fed651b74a13b6cc7f65a47c6f662ffe5475b903cb902cffd545ad1252e  .vite/build/src-ghAWefM3.js
+076910a884f85d9c61678914cb49ec10d9a2e478d283f74b15280190a2b56ad4  .vite/build/startup-requirements-Da3KfG8r.js
+a3e622f8d80a83e58fb3cfcc640fa7e14e6461cccdae9ef7d7b0c821dde256b7  .vite/build/preload.js
+
+# Code signing CDHashes
+e1349d6ed2e68052b20be68e0a9fee08bd867ca117c167f9d9aa17e4bac293ec  ChatGPT.app
+bfe850acaae179ac2dbed1779f659864a4d4c2b7  Resources/native/devicecheck.node
+7b7354863993a0f40567b0085953a93262c13678  Resources/native/remote-control-device-key.node
+5e592aebd4810e72d96d9e3efc73abf7d1b9f89c  Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
