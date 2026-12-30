@@ -106,6 +106,15 @@ Desktop renderer requests (OpenAI domains)
 - Windows and Linux behavior is derived from the shared JavaScript/CLI code. No Windows or Linux binaries were executed for this report.
 - Server-side storage, retention, and risk-scoring logic are not visible from the client.
 
+## What can be done with these findings
+
+- **Verify a build:** `scripts/verify.sh` checks hashes, signatures, addon strings, and local cookie state.
+- **Mint a DeviceCheck token locally:** `require("…/devicecheck.node").generateToken()` works from plain Node.js on Apple Silicon. The server still validates the token with Apple, so a local token is not a bypass.
+- **Query feature flags:** the embedded Statsig client keys return live gate/config payloads from `https://ab.chatgpt.com/v1/initialize`. They are public client keys, not secrets.
+- **Send test metrics:** the OTLP endpoint accepts a dummy POST with the CLI Statsig key (`202 {"success":true}`).
+- **Inspect integrity state:** look for `electron-integrity-state-envelope` in Electron global state and `__Secure-oai-is` in the webview cookie jar after a successful OpenAI response carrying `X-OAI-IS-Update`.
+- **Diff versions:** the extracted JS hashes in `evidence/hashes.txt` make it easy to detect when OpenAI changes the envelope, signals, or endpoints.
+
 ## Responsible disclosure / safety
 
 This repository documents mechanism and data categories. It does **not** provide a recipe to forge devices, bypass attestation, or evade anti-abuse checks. Client-side keys (Sentry DSN, Statsig SDK keys) are public identifiers by design; they are listed so defenders can verify what the client uses.
